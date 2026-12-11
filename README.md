@@ -31,7 +31,7 @@ Data cleaning, preprocessing, statistical analysis, and visualization techniques
 ## 📂 Project Structure
 
 ```text
-project1/
+ecommerce-sales-analysis/
 │
 ├── config/
 │   └── settings.py
