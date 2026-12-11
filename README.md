@@ -50,7 +50,6 @@ project1/
 └── README.md
 ```
 
-*Note: The dataset filename and folder structure should match your actual project setup.*
 
 ## 📊 Analysis Performed
 
@@ -153,9 +152,9 @@ python main.py
 
 ## 👨‍💻 Author
 
-**Your Name**
+SHAIK MOHAMMAD SHAREEF
 
-GitHub: [Your GitHub Profile](https://github.com/your-username)
+GitHub: https://github.com/shareefshaik07
 
 ---
 
